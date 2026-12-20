@@ -72,7 +72,7 @@
    <img src="https://img.shields.io/badge/Repository%20Views-View%20GitHub%20Insights-0072FF?style=flat-square&logo=github"
     alt="Repository Views"
 
-  <a href="http://127.0.0.1:5500/index.html" target="_blank">
+  <a href="http://127.0.0.1:5500/" target="_blank">
   <img src="https://img.shields.io/badge/▶_PLAY_ONLINE-00C853?style=for-the-badge" alt="Play online">
 </a>
 </p>
