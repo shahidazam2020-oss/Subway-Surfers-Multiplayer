@@ -22,12 +22,10 @@ Explore seven beautifully designed city environments, compete against players wo
   <a href="https://github.com/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer">
     <img src="https://img.shields.io/badge/Explore%20Repository-GitHub-black?style=for-the-badge&logo=github" alt="GitHub Repository">
   </a>
-</p>
-
-<p align="center">
   <a href="http://127.0.0.1:5500/index.html" target="_blank">
   <img src="https://img.shields.io/badge/▶_PLAY_ONLINE-00C853?style=for-the-badge" alt="Play online">
 </a>
+</p>
 
 ---
 
