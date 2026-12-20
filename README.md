@@ -65,7 +65,8 @@
     <img src="https://img.shields.io/github/forks/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=social" alt="GitHub forks">
   </a>
   <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=flat-square&color=0072FF" alt="Last commit">
-  <img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=flat-square&color=success" alt="Repository size">
+<img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=flat-square&color=success&cacheSeconds=300"
+  alt="GitHub Repository Size"/>
   <img src="https://img.shields.io/github/languages/top/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=flat-square&color=yellow" alt="Top language">
   <img src="https://img.shields.io/github/license/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=flat-square" alt="License">
    <img src="https://img.shields.io/badge/Repository%20Views-View%20GitHub%20Insights-0072FF?style=flat-square&logo=github"
