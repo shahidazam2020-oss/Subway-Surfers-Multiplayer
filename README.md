@@ -69,16 +69,7 @@
   <img src="https://img.shields.io/github/languages/top/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=flat-square&color=yellow" alt="Top language">
   <img src="https://img.shields.io/github/license/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=flat-square" alt="License">
   <img src="https://komarev.com/ghpvc/?username=shahidazam2020-oss&label=Repository%20Views&color=0072FF&style=flat-square" alt="Repository views">
-</p>
 
-<p align="center">
-  <a href="#-game-overview">Overview</a> •
-  <a href="#-gameplay-features">Features</a> •
-  <a href="#-multiplayer-system">Multiplayer</a> •
-  <a href="#-how-to-play">Controls</a> •
-  <a href="#-installation">Installation</a> •
-  <a href="#-about-the-developer">Developer</a>
-</p>
   <a href="http://127.0.0.1:5500/index.html" target="_blank">
   <img src="https://img.shields.io/badge/▶_PLAY_ONLINE-00C853?style=for-the-badge" alt="Play online">
 </a>
