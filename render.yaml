@@ -1,0 +1,14 @@
+# One-click server deploy on Render (https://render.com): New > Blueprint > pick this repo.
+services:
+  - type: web
+    name: subway-rush-server
+    runtime: node
+    rootDir: .
+    buildCommand: cd server && npm install --omit=dev
+    startCommand: cd server && node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: SERVE_CLIENT
+        value: "false"
+      - key: ALLOWED_ORIGINS
+        sync: false   # e.g. https://shahidazam2020-oss.github.io

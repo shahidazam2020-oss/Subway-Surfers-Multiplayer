@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#101522" />
+  <meta name="description" content="Subway Rush: a 3D endless runner. Dodge trains, grab coins and power-ups, unlock runners." />
+  <title>Subway Rush: World Tour – 3D Endless Runner</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23ffc61a' stroke='%23d18a00' stroke-width='8'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="config.js"></script>
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+  </script>
+</head>
+<body data-screen="menu">
+  <canvas id="game"></canvas>
+
+  <div class="hud">
+    <div class="col">
+      <div class="pill" id="score-hud">0</div>
+      <div class="pill" id="best-hud2" style="font-size:12px;padding:4px 10px"><span id="dist-hud">0 m</span></div>
+      <div class="chips">
+        <div class="chip" id="chip-magnet" style="--c:#e8253b">Magnet</div>
+        <div class="chip" id="chip-sneak" style="--c:#3ddc97">Sneakers</div>
+        <div class="chip" id="chip-mult" style="--c:#4aa8ff">Score x2</div>
+      </div>
+    </div>
+    <div class="col r">
+      <div class="row" style="gap:8px;align-items:center">
+        <div class="pill"><div class="coin-dot"></div><span id="coins-hud">0</span></div>
+        <button id="pause-btn" aria-label="Pause">II</button>
+      </div>
+      <div class="pill" id="best-hud">BEST 0</div>
+    </div>
+  </div>
+  <div id="flash"></div>
+  <div id="net-ind" class="hidden"></div>
+  <div id="countdown" class="hidden">3</div>
+  <div id="mp-hud" class="hidden">
+    <div id="mp-rank">1/1</div>
+    <div id="mp-board"></div>
+    <div class="mpbar"><i id="mp-prog"></i></div>
+  </div>
+
+  <section class="screen" id="menu">
+    <div class="panel">
+      <h1 class="title">SUBWAY<br />RUSH</h1>
+      <div class="sub">WORLD TOUR</div>
+      <div class="wallet"><div class="coin-dot"></div><span id="total-coins">0</span> coins &nbsp;·&nbsp; <span id="city-label">Islamabad</span></div>
+      <button class="btn main" data-go="play">Play solo</button>
+      <button class="btn mp-btn" data-go="mp">Multiplayer</button>
+      <div class="row">
+        <button class="btn" data-go="world">World Tour</button>
+        <button class="btn" data-go="chars">Runners</button>
+      </div>
+      <div class="row">
+        <button class="btn" data-go="settings">Settings</button>
+        <button class="btn" data-go="dev">About</button>
+      </div>
+      <p class="hint">Arrows/A-D lane, W/Space jump, S roll, Esc pause. Swipe on touch.<br />Designed &amp; Developed by <b>Shahid Azam</b></p>
+    </div>
+  </section>
+
+  <section class="screen world hidden" id="world">
+    <div class="wtop"><h2 class="title sm">WORLD TOUR</h2><div class="hint" id="world-prog"></div><span id="city-count" class="hidden"></span></div>
+    <div class="cities" id="city-list"></div>
+    <button class="btn" data-go="menu">Back</button>
+  </section>
+
+  <section class="screen devscreen hidden" id="dev">
+    <div class="devcard">
+      <div class="avatar">SA</div>
+      <h2 class="title sm">Shahid Azam</h2>
+      <p class="role">Computer Science | Artificial Intelligence | Machine Learning</p>
+      <div class="card"><h3>Education</h3><p>MS Computer Science (Specialization in Artificial Intelligence)<br />Institute of Management Sciences (IMSciences), Peshawar, Pakistan</p></div>
+      <div class="card"><h3>Interests</h3><p class="tags"><span>Artificial Intelligence</span><span>Machine Learning</span><span>Deep Learning</span><span>Natural Language Processing</span><span>Computer Vision</span><span>Research &amp; Software Development</span></p></div>
+      <div class="links">
+        <a class="btn main" href="https://github.com/shahidazam2020-oss" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://shahidazam2027.netlify.app/" target="_blank" rel="noopener">Portfolio</a>
+        <a class="btn" href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://www.researchgate.net/profile/Shahid-Azam-5" target="_blank" rel="noopener">ResearchGate</a>
+        <a class="btn" href="mailto:shahidazam2020@gmail.com">Contact</a>
+      </div>
+      <button class="btn" data-go="menu">Back</button>
+    </div>
+  </section>
+
+  <section class="screen center hidden" id="mp">
+    <h2 class="title sm">MULTIPLAYER</h2>
+    <div class="panel">
+      <input id="mp-name" class="field" maxlength="16" placeholder="Your name" autocomplete="off" />
+      <button class="btn main" id="mp-create">Create room</button>
+      <div class="row"><input id="mp-code" class="field" maxlength="5" placeholder="ROOM CODE" autocapitalize="characters" autocomplete="off" /><button class="btn" id="mp-join">Join</button></div>
+      <button class="btn" id="mp-quick">Quick match</button>
+      <p class="hint" id="mp-msg"></p>
+      <details><summary class="hint">Server address</summary><input id="mp-server" class="field" placeholder="auto (the site you opened)" autocomplete="off" /></details>
+      <button class="btn" data-go="menu">Back</button>
+    </div>
+  </section>
+
+  <section class="screen center hidden" id="lobby">
+    <h2 class="title sm">LOBBY</h2>
+    <div class="codebox">Room code <b id="lobby-code">-----</b> <button class="btn sm" id="copy-code">Copy link</button></div>
+    <label class="hint">City <select id="lobby-city" class="field"></select></label>
+    <div class="plist" id="lobby-players"></div>
+    <p class="hint" id="lobby-msg"></p>
+    <div class="panel">
+      <button class="btn main" id="lobby-start">Start race</button>
+      <button class="btn" id="lobby-ready">Ready</button>
+      <button class="btn" id="lobby-leave">Leave</button>
+    </div>
+  </section>
+
+  <section class="screen center hidden" id="mpres">
+    <h2 class="title sm">RESULTS</h2>
+    <div class="plist" id="res-list"></div>
+    <p class="hint" id="res-msg"></p>
+    <div class="panel">
+      <button class="btn main" id="res-lobby">Rematch (back to lobby)</button>
+      <button class="btn" id="res-leave">Leave room</button>
+    </div>
+  </section>
+
+  <section class="screen center hidden" id="chars">
+    <h2 class="title sm">RUNNERS</h2>
+    <div class="wallet"><div class="coin-dot"></div><span id="total-coins-2">0</span></div>
+    <div class="chars" id="char-list"></div>
+    <button class="btn" data-go="menu">Back</button>
+  </section>
+
+  <section class="screen center hidden" id="settings">
+    <h2 class="title sm">SETTINGS</h2>
+    <div class="panel">
+      <button class="btn" id="gfx-btn">Graphics: High</button>
+      <button class="btn" id="sound-btn">Sound: On</button>
+      <button class="btn" id="music-btn">Music: On</button>
+      <label class="hint">Volume <input type="range" id="vol" min="0" max="100" style="width:100%" /></label>
+      <button class="btn" id="fs-btn">Fullscreen</button>
+      <button class="btn" id="reset-btn">Reset progress</button>
+      <button class="btn" data-go="menu">Back</button>
+      <p class="hint">Subway Rush: World Tour<br />Designed &amp; Developed by Shahid Azam</p>
+    </div>
+  </section>
+
+  <section class="screen center hidden" id="pause">
+    <h2 class="title sm">PAUSED</h2>
+    <div class="panel">
+      <button class="btn main" data-go="resume">Resume</button>
+      <button class="btn" data-go="restart">Restart</button>
+      <button class="btn" data-go="menu">Main menu</button>
+    </div>
+  </section>
+
+  <section class="screen center hidden" id="over">
+    <h2 class="title sm">BUSTED!</h2>
+    <div id="new-best" class="new-best hidden">New best score!</div>
+    <div class="stat">Score <span id="final-score">0</span></div>
+    <div class="stat">Distance <span id="final-dist">0 m</span></div>
+    <div class="stat">Coins <span id="final-coins">0</span></div>
+    <div id="unlock-msg" class="new-best hidden"></div>
+    <div class="hint">Best <span id="final-best">0</span></div>
+    <div class="panel">
+      <button class="btn main" data-go="play">Play again</button>
+      <button class="btn" data-go="menu">Main menu</button>
+    </div>
+  </section>
+
+  <div id="loading"><h1 class="title sm">SUBWAY RUSH<br />WORLD TOUR</h1><div class="bar"></div><p class="hint">Designed &amp; Developed by Shahid Azam</p></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
