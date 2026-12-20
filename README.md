@@ -1,27 +1,84 @@
-# 🚇 Subway Rush: World Tour Multiplayer
+<!-- ====================================================== -->
+<!--       SUBWAY SURFERS MULTIPLAYER                        -->
+<!--       3D BROWSER GAME | PROJECT README                  -->
+<!-- ====================================================== -->
 
-### 🎮 3D Endless Runner | 🌍 Seven Global Destinations | 🏆 Online Multiplayer | ⚡ Real Time Racing
-
-**Run the rails. Challenge your friends. Explore the world. Become the ultimate runner.**
-
-Welcome to **Subway Rush: World Tour Multiplayer**, a browser based 3D endless runner game developed by **Shahid Azam** using JavaScript and Three.js.
-
-Experience fast paced running, challenging obstacles, moving trains, collectible coins, special power ups, unlockable characters, and competitive multiplayer racing.
-
-Explore seven beautifully designed city environments, compete against players worldwide, and push your running skills to the limit.
+<a id="top"></a>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Game-3D%20Endless%20Runner-blueviolet?style=for-the-badge" alt="Game">
-  <img src="https://img.shields.io/badge/Multiplayer-2%20to%208%20Players-success?style=for-the-badge" alt="Multiplayer">
-  <img src="https://img.shields.io/badge/Cities-7-orange?style=for-the-badge" alt="Cities">
-  <img src="https://img.shields.io/badge/Platform-Web-blue?style=for-the-badge" alt="Platform">
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:0072FF&height=250&section=header&text=SUBWAY%20SURFERS%20MULTIPLAYER&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=3D%20Endless%20Runner%20%7C%20Online%20Multiplayer%20%7C%20Competitive%20Racing&descAlignY=58&descSize=14"
+    width="100%"
+    alt="Subway Surfers Multiplayer"
+  />
+</p>
+
+<h1 align="center">🚇 Subway Surfers Multiplayer</h1>
+
+<h3 align="center">
+  🎮 3D Endless Runner · 🌐 Online Multiplayer · 🏆 Competitive Racing
+</h3>
+
+<p align="center">
+  <b>Run the rails. Challenge your friends. Collect coins. Become the ultimate runner.</b>
+</p>
+
+<p align="center">
+  A browser-based 3D endless runner featuring real-time multiplayer racing,
+  interactive environments, moving trains, unlockable characters, special
+  power-ups, and competitive gameplay for up to eight players.
 </p>
 
 <p align="center">
   <a href="https://github.com/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer">
-    <img src="https://img.shields.io/badge/Explore%20Repository-GitHub-black?style=for-the-badge&logo=github" alt="GitHub Repository">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code">
   </a>
+  <a href="https://github.com/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer/issues">
+    <img src="https://img.shields.io/badge/REPORT_ISSUE-GitHub-E65100?style=for-the-badge&logo=github&logoColor=white" alt="Report an issue">
+  </a>
+  <a href="https://github.com/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer/fork">
+    <img src="https://img.shields.io/badge/FORK_PROJECT-0072FF?style=for-the-badge&logo=github&logoColor=white" alt="Fork project">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Genre-Endless%20Runner-8A2BE2?style=for-the-badge" alt="Genre">
+  <img src="https://img.shields.io/badge/Graphics-3D%20WebGL-0072FF?style=for-the-badge" alt="Graphics">
+  <img src="https://img.shields.io/badge/Multiplayer-2%20to%208%20Players-009688?style=for-the-badge" alt="Multiplayer">
+  <img src="https://img.shields.io/badge/Platform-Web%20Browser-E65100?style=for-the-badge" alt="Platform">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket">
+</p>
+
+<p align="center">
+  <a href="https://github.com/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer/stargazers">
+    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=social" alt="GitHub stars">
+  </a>
+  <a href="https://github.com/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer/forks">
+    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=social" alt="GitHub forks">
+  </a>
+  <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=flat-square&color=0072FF" alt="Last commit">
+  <img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=flat-square&color=success" alt="Repository size">
+  <img src="https://img.shields.io/github/languages/top/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=flat-square&color=yellow" alt="Top language">
+  <img src="https://img.shields.io/github/license/shahidazam2020-oss/shahidazam2020-oss-Subway-Surfers-Multiplayer?style=flat-square" alt="License">
+  <img src="https://komarev.com/ghpvc/?username=shahidazam2020-oss&label=Repository%20Views&color=0072FF&style=flat-square" alt="Repository views">
+</p>
+
+<p align="center">
+  <a href="#-game-overview">Overview</a> •
+  <a href="#-gameplay-features">Features</a> •
+  <a href="#-multiplayer-system">Multiplayer</a> •
+  <a href="#-how-to-play">Controls</a> •
+  <a href="#-installation">Installation</a> •
+  <a href="#-about-the-developer">Developer</a>
+</p>
   <a href="http://127.0.0.1:5500/index.html" target="_blank">
   <img src="https://img.shields.io/badge/▶_PLAY_ONLINE-00C853?style=for-the-badge" alt="Play online">
 </a>
