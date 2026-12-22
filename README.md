@@ -327,7 +327,7 @@
 | 👟 Super Sneakers | Provides higher jumps |
 | ✖️ Score ×2 | Doubles the score multiplier |
 
-Collect these power ups during your run to improve your performance.
+**Collect these power ups during your run to improve your performance.**
 
 ---
 
