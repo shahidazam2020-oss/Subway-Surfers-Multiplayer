@@ -291,7 +291,7 @@
 
 **🇫🇷 Paris**
 
-Enjoy Paris inspired architecture featuring the Eiffel Tower and traditional city buildings.
+**Enjoy Paris inspired architecture featuring the Eiffel Tower and traditional city buildings.**
 
 **🇯🇵 Tokyo**
 
