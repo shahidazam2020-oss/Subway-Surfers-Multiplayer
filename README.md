@@ -275,7 +275,7 @@
 
 **🇬🇧 London**
 
-Explore a rainy environment featuring Big Ben, London Eye, Tower Bridge, and traditional double decker buses.
+**Explore a rainy environment featuring Big Ben, London Eye, Tower Bridge, and traditional double decker buses.**
 
 **🇹🇷 Ankara**
 
