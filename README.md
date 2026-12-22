@@ -120,7 +120,7 @@
 
 ### 💡 Project Vision
 
-The main goal is to develop an accessible browser based 3D running game that combines:
+**The main goal is to develop an accessible browser based 3D running game that combines:**
 
 * Interactive 3D environments.
 * Smooth and responsive gameplay.
