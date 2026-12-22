@@ -231,7 +231,7 @@
 
 ## 🌍 World Tour: Explore Seven Cities
 
-Travel through seven international destinations, each featuring its own visual identity, landmarks, buildings, train designs, weather effects, and music.
+**Travel through seven international destinations, each featuring its own visual identity, landmarks, buildings, train designs, weather effects, and music.**
 
 | Destination | Country | Unlock Score | Famous Landmarks |
 |:---|:---|:---:|:---|
