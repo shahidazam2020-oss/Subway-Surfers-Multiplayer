@@ -319,7 +319,7 @@
 
 ## ⚡ Power Up System
 
-Three special power ups provide additional gameplay advantages.
+**Three special power ups provide additional gameplay advantages.**
 
 | Power Up | Function |
 |:---|:---|
