@@ -245,7 +245,7 @@
 
 ### 🗺️ Destination Progression
 
-Your journey starts in Islamabad.
+**Your journey starts in Islamabad.**
 
 As your highest score increases, new destinations become available.
 
