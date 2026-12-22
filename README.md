@@ -287,7 +287,7 @@
 
 **🇦🇪 Dubai**
 
-Experience a futuristic skyline inspired by Burj Khalifa and modern glass buildings.
+**Experience a futuristic skyline inspired by Burj Khalifa and modern glass buildings.**
 
 **🇫🇷 Paris**
 
