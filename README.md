@@ -112,7 +112,7 @@
 
 ## 🌟 Game Overview
 
-Subway Rush: World Tour Multiplayer combines classic endless runner gameplay with modern 3D graphics and online multiplayer functionality.
+**Subway Rush: World Tour Multiplayer combines classic endless runner gameplay with modern 3D graphics and online multiplayer functionality.**
 
 Players run across three lanes, avoid obstacles, jump over barriers, roll under signs, and collect coins while travelling through different international destinations.
 
