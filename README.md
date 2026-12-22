@@ -267,7 +267,7 @@
 
 ### 🏙️ Unique City Environments
 
-Every destination offers a different atmosphere.
+**Every destination offers a different atmosphere.**
 
 **🇵🇰 Islamabad**
 
