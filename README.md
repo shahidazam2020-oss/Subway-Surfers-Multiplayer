@@ -313,7 +313,7 @@
 * Saved character selection.
 * Different running and movement animations.
 
-The selected runner is retained in browser storage.
+**The selected runner is retained in browser storage.**
 
 ---
 
