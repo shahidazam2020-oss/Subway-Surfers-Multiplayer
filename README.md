@@ -271,7 +271,7 @@
 
 **🇵🇰 Islamabad**
 
-Experience Pakistan's capital with Faisal Mosque, Margalla Hills, green and white trains, and city inspired decorations.
+**Experience Pakistan's capital with Faisal Mosque, Margalla Hills, green and white trains, and city inspired decorations.**
 
 **🇬🇧 London**
 
