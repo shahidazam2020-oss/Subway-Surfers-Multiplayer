@@ -130,7 +130,7 @@
 * Cross device gaming support.
 * Lightweight browser technology.
 
-No traditional build process is required to run the client.
+**No traditional build process is required to run the client.**
 
 ---
 
