@@ -283,7 +283,7 @@
 
 **🇸🇦 Riyadh**
 
-Run through desert inspired surroundings featuring sand dunes, palm trees, drifting dust, and modern towers.
+**Run through desert inspired surroundings featuring sand dunes, palm trees, drifting dust, and modern towers.**
 
 **🇦🇪 Dubai**
 
