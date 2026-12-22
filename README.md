@@ -295,7 +295,7 @@
 
 **🇯🇵 Tokyo**
 
-Explore a neon inspired environment with Tokyo Tower, night skies, glowing signs, and falling petals.
+**Explore a neon inspired environment with Tokyo Tower, night skies, glowing signs, and falling petals.**
 
 ---
 
