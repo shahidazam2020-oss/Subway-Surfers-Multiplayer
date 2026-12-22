@@ -279,7 +279,7 @@
 
 **🇹🇷 Ankara**
 
-Discover an environment inspired by Anıtkabir and Atakule.
+**Discover an environment inspired by Anıtkabir and Atakule.**
 
 **🇸🇦 Riyadh**
 
