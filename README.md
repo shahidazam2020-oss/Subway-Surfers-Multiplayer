@@ -158,7 +158,7 @@
 
 ## 🎯 Project Objectives
 
-The project focuses on developing an engaging and technically interesting browser gaming experience.
+**The project focuses on developing an engaging and technically interesting browser gaming experience.**
 
 * Create a fully playable 3D endless runner.
 * Implement three lane movement mechanics.
