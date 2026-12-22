@@ -303,7 +303,7 @@
 
 **The game includes three playable runners.**
 
-Players can unlock additional characters by collecting coins during gameplay.
+**Players can unlock additional characters by collecting coins during gameplay.**
 
 ### Character System
 
