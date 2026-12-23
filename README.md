@@ -370,7 +370,7 @@
 
 **The backend runs using Node.js and the WebSocket library.**
 
-Its main responsibilities include:
+**Its main responsibilities include:**
 
 * Managing multiplayer rooms.
 * Running a shared 30 Hz game simulation.
