@@ -354,7 +354,7 @@
 
 **1. Private Room**
 
-Create a private room and invite friends using a unique room code or invitation link.
+**Create a private room and invite friends using a unique room code or invitation link.**
 
 **2. Quick Match**
 
