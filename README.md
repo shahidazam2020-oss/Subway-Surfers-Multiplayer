@@ -480,7 +480,7 @@ The server also includes:
 
 ### Browser Storage
 
-The game saves important progress locally.
+**The game saves important progress locally.**
 
 | Saved Information | Purpose |
 |:---|:---|
