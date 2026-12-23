@@ -583,7 +583,7 @@ flowchart TD
 
 ## 📂 Repository Structure
 
-The project is organized into separate directories for gameplay, rendering, networking, and backend functionality.
+**The project is organized into separate directories for gameplay, rendering, networking, and backend functionality.**
 
 ```text
 Subway-Surfers-Multiplayer/
