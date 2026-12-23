@@ -624,7 +624,7 @@ Subway-Surfers-Multiplayer/
 
 ## 💻 Installation and Local Setup
 
-Follow these instructions to run the game on your computer.
+**Follow these instructions to run the game on your computer.**
 
 ### Prerequisites
 
