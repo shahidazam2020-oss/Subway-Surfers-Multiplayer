@@ -385,7 +385,7 @@
 
 ### ⚙️ Network Synchronization
 
-The multiplayer system uses several techniques to maintain synchronization.
+**The multiplayer system uses several techniques to maintain synchronization.**
 
 * Client side movement prediction.
 * Server authoritative game simulation.
