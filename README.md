@@ -468,7 +468,7 @@ The server also includes:
 
 ## 🏆 Scoring and Saved Progress
 
-The game includes a progression system that tracks player achievements.
+**The game includes a progression system that tracks player achievements.**
 
 ### Scoring System
 
