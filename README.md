@@ -394,7 +394,7 @@
 * Shared deterministic track generation.
 * Session token based reconnection.
 
-The server validates player actions and calculates the official race results.
+**The server validates player actions and calculates the official race results.**
 
 Client submitted scores and positions are not trusted.
 
