@@ -366,7 +366,7 @@
 
 ### 🔄 Real Time Multiplayer Architecture
 
-The multiplayer system uses an authoritative server architecture.
+**The multiplayer system uses an authoritative server architecture.**
 
 The backend runs using Node.js and the WebSocket library.
 
