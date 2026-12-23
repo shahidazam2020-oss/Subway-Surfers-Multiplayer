@@ -495,7 +495,7 @@ Progress is stored using browser Local Storage.
 
 ## 🖼️ Graphics and Visual Experience
 
-The game uses Three.js to create interactive 3D environments directly inside the browser.
+**The game uses Three.js to create interactive 3D environments directly inside the browser.**
 
 ### Graphics Features
 
