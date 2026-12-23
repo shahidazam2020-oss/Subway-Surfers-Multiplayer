@@ -362,7 +362,7 @@
 
 **3. Solo Mode**
 
-Enjoy the endless runner experience without joining a multiplayer race.
+**Enjoy the endless runner experience without joining a multiplayer race.**
 
 ### 🔄 Real Time Multiplayer Architecture
 
