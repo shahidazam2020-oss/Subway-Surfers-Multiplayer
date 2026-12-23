@@ -396,7 +396,7 @@
 
 **The server validates player actions and calculates the official race results.**
 
-Client submitted scores and positions are not trusted.
+**Client submitted scores and positions are not trusted.**
 
 ### 🔐 Multiplayer Security
 
