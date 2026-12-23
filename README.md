@@ -532,7 +532,7 @@ The game includes an audio system based on the Web Audio API.
 * Audio settings.
 * Sound on and off controls.
 
-The core music and sound effects are generated through code.
+**The core music and sound effects are generated through code.**
 
 ---
 
