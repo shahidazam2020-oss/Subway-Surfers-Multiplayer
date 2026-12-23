@@ -368,7 +368,7 @@
 
 **The multiplayer system uses an authoritative server architecture.**
 
-The backend runs using Node.js and the WebSocket library.
+**The backend runs using Node.js and the WebSocket library.**
 
 Its main responsibilities include:
 
