@@ -358,7 +358,7 @@
 
 **2. Quick Match**
 
-Find an available multiplayer session and compete with other players.
+**Find an available multiplayer session and compete with other players.**
 
 **3. Solo Mode**
 
