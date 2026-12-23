@@ -413,7 +413,7 @@ The server also includes:
 
 ## 🕹️ How to Play
 
-The controls are designed for both desktop and mobile players.
+**The controls are designed for both desktop and mobile players.**
 
 ### Keyboard Controls
 
