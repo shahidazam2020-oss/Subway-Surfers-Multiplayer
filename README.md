@@ -452,7 +452,7 @@ The server also includes:
 
 ## 🚧 Obstacles and Challenges
 
-Players must overcome several environmental challenges.
+**Players must overcome several environmental challenges.**
 
 | Obstacle | Required Action |
 |:---|:---|
