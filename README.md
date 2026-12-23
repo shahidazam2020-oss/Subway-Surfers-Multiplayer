@@ -522,7 +522,7 @@ Progress is stored using browser Local Storage.
 
 ## 🔊 Audio and Sound Design
 
-The game includes an audio system based on the Web Audio API.
+**The game includes an audio system based on the Web Audio API.**
 
 ### Audio Features
 
