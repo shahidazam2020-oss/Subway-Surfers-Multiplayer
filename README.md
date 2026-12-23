@@ -562,7 +562,7 @@ flowchart TD
 
 ## 🛠️ Technology Stack
 
-This project uses modern web technologies without requiring a traditional frontend build process.
+**This project uses modern web technologies without requiring a traditional frontend build process.**
 
 | Technology | Purpose |
 |:---|:---|
