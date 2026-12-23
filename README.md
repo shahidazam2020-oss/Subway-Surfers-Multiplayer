@@ -516,7 +516,7 @@ Progress is stored using browser Local Storage.
 | High | Improved visual quality |
 | Ultra | Highest available graphics settings |
 
-The settings adjust resolution scaling and shadow quality.
+**The settings adjust resolution scaling and shadow quality.**
 
 ---
 
