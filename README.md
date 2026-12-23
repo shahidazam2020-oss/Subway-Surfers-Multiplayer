@@ -462,7 +462,7 @@ The server also includes:
 | 🛤️ Train Ramps | Jump onto Train Roof |
 | 🚄 Train Collisions | Avoid Contact |
 
-The difficulty increases as players continue running.
+**The difficulty increases as players continue running.**
 
 ---
 
