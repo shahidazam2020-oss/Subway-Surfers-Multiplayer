@@ -335,7 +335,7 @@
 
 **One of the most important features of this project is its online multiplayer functionality.**
 
-Challenge other players in competitive racing sessions.
+**Challenge other players in competitive racing sessions.**
 
 ### 🎮 Multiplayer Features
 
