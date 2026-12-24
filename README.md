@@ -771,7 +771,7 @@ window.SERVER_URL = 'wss://your-game-server.onrender.com';
 
 ### Environment Variables
 
-The server configuration supports:
+**The server configuration supports:**
 
 | Variable | Purpose |
 |:---|:---|
