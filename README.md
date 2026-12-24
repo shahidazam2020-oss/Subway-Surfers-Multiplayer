@@ -684,7 +684,7 @@ npm test
 
 ## 📱 Test Multiplayer on Two Devices
 
-You can test multiplayer using two devices connected to the same Wi Fi network.
+**You can test multiplayer using two devices connected to the same Wi Fi network.**
 
 1. Start the server on your computer.
 2. Open Command Prompt.
