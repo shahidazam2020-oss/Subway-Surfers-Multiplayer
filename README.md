@@ -937,7 +937,7 @@ If you want to improve the project:
 4. Test your modifications.
 5. Submit a Pull Request.
 
-You can also report bugs or suggest new gameplay features through GitHub Issues.
+**You can also report bugs or suggest new gameplay features through GitHub Issues.**
 
 ---
 
