@@ -829,7 +829,7 @@ assets/player.glb
 
 ## 🌐 Browser and Device Compatibility
 
-The game is designed to run inside modern web browsers.
+**The game is designed to run inside modern web browsers.**
 
 | Platform | Support |
 |:---|:---|
