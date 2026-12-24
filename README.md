@@ -724,7 +724,7 @@ http://192.168.1.20:3000
 5. Configure the `ALLOWED_ORIGINS` environment variable.
 6. Deploy the application.
 
-Your server will receive an address similar to:
+**Your server will receive an address similar to:**
 
 ```text
 https://your-game-server.onrender.com
