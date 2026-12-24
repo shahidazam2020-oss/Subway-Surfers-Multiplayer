@@ -749,7 +749,7 @@ https://your-game-server.onrender.com
 5. Choose the root directory.
 6. Save your settings.
 
-Your game will become available at:
+**Your game will become available at:**
 
 ```text
 https://username.github.io/repository-name/
