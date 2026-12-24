@@ -849,7 +849,7 @@ The game is designed to run inside modern web browsers.
 * Landscape orientation.
 * Fullscreen gameplay.
 
-Performance depends on the device hardware and selected graphics settings.
+**Performance depends on the device hardware and selected graphics settings.**
 
 ---
 
