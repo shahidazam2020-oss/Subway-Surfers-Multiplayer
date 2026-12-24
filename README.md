@@ -715,7 +715,7 @@ http://192.168.1.20:3000
 
 **The repository includes a `render.yaml` configuration file.**
 
-General steps:
+**General steps:**
 
 1. Push the repository to GitHub.
 2. Open Render.
