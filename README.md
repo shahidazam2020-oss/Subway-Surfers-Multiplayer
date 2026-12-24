@@ -740,7 +740,7 @@ https://your-game-server.onrender.com
 
 ### Option 3: GitHub Pages
 
-The frontend can also be hosted using GitHub Pages.
+**The frontend can also be hosted using GitHub Pages.**
 
 1. Open your repository settings.
 2. Select Pages.
