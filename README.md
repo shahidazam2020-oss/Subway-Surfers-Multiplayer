@@ -767,7 +767,7 @@ window.SERVER_URL = 'wss://your-game-server.onrender.com';
 
 **For an HTTPS website, the multiplayer connection must use secure WebSockets (`wss://`).**
 
-Players can also enter a server address through Multiplayer settings.
+**Players can also enter a server address through Multiplayer settings.**
 
 ### Environment Variables
 
