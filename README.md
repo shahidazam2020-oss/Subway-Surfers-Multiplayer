@@ -734,7 +734,7 @@ https://your-game-server.onrender.com
 
 **A Dockerfile is included for container based hosting.**
 
-The server listens on the environment provided `$PORT`.
+**The server listens on the environment provided `$PORT`.**
 
 You can use supported hosting platforms such as Fly.io or Railway.
 
