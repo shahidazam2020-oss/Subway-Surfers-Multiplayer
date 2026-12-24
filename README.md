@@ -538,7 +538,7 @@ Progress is stored using browser Local Storage.
 
 ## 🧭 Game Workflow
 
-The following diagram explains the general gameplay progression.
+**The following diagram explains the general gameplay progression.**
 
 ```mermaid
 flowchart TD
