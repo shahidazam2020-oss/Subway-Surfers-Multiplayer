@@ -732,7 +732,7 @@ https://your-game-server.onrender.com
 
 ### Option 2: Docker Deployment
 
-A Dockerfile is included for container based hosting.
+**A Dockerfile is included for container based hosting.**
 
 The server listens on the environment provided `$PORT`.
 
