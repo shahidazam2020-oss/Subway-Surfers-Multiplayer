@@ -678,7 +678,7 @@ Inside the server directory, execute:
 npm test
 ```
 
-This runs the automated end to end multiplayer test using real WebSocket clients.
+**This runs the automated end to end multiplayer test using real WebSocket clients.**
 
 ---
 
