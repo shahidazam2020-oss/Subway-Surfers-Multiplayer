@@ -668,7 +668,7 @@ Visit:
 http://localhost:3000
 ```
 
-You can now access the game and test multiplayer functionality.
+**You can now access the game and test multiplayer functionality.**
 
 ### Step 6: Run Multiplayer Tests
 
