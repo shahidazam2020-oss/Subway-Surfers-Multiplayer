@@ -703,7 +703,7 @@ http://192.168.1.20:3000
 8. Create a room on the first device.
 9. Join using the room code on the second device.
 
-Both players can now participate in the same race.
+**Both players can now participate in the same race.**
 
 ---
 
