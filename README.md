@@ -713,7 +713,7 @@ http://192.168.1.20:3000
 
 ### Option 1: Render Deployment
 
-The repository includes a `render.yaml` configuration file.
+**The repository includes a `render.yaml` configuration file.**
 
 General steps:
 
