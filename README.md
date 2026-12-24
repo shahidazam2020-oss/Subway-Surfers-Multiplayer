@@ -709,7 +709,7 @@ http://192.168.1.20:3000
 
 ## 🚀 Deployment Guide
 
-The project supports separate frontend and multiplayer server deployment.
+**The project supports separate frontend and multiplayer server deployment.**
 
 ### Option 1: Render Deployment
 
