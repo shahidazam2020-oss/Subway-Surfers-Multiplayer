@@ -783,7 +783,7 @@ window.SERVER_URL = 'wss://your-game-server.onrender.com';
 
 ## 🔧 Customization Guide
 
-Developers can customize different parts of the game.
+**Developers can customize different parts of the game.**
 
 ### Gameplay Settings
 
