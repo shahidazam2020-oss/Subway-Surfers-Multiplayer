@@ -736,7 +736,7 @@ https://your-game-server.onrender.com
 
 **The server listens on the environment provided `$PORT`.**
 
-You can use supported hosting platforms such as Fly.io or Railway.
+**You can use supported hosting platforms such as Fly.io or Railway.**
 
 ### Option 3: GitHub Pages
 
