@@ -869,7 +869,7 @@ python3 -m http.server 8000
 
 ### Multiplayer Connection Failed
 
-Check the following:
+**Check the following:**
 
 * The multiplayer server is running.
 * The server address is correct.
