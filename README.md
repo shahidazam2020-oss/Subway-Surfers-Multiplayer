@@ -793,7 +793,7 @@ Open:
 src/main.js
 ```
 
-Modify the `CONFIG` object to adjust gameplay parameters such as:
+**Modify the `CONFIG` object to adjust gameplay parameters such as:**
 
 * Running speed.
 * Gravity.
