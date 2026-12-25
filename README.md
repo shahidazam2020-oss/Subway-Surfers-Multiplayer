@@ -813,7 +813,7 @@ src/main.js
 
 ### Custom 3D Character
 
-The project supports an optional custom GLB character model.
+**The project supports an optional custom GLB character model.**
 
 1. Export a 3D character in GLB format.
 2. Include running, jumping, and rolling animations.
