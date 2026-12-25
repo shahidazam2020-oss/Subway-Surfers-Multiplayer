@@ -888,7 +888,7 @@ Verify that:
 
 ### Game Performance Is Slow
 
-Try changing the graphics preset to Low or Medium.
+**Try changing the graphics preset to Low or Medium.**
 
 Also close unnecessary browser tabs and applications.
 
