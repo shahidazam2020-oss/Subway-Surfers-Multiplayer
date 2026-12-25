@@ -961,7 +961,7 @@ If you want to improve the project:
 
 **Three.js is distributed under its own MIT license. See `vendor/three/LICENSE`.**
 
-This is an independent project and is not affiliated with any commercial endless runner franchise.
+**This is an independent project and is not affiliated with any commercial endless runner franchise.**
 
 ---
 
