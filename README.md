@@ -805,7 +805,7 @@ src/main.js
 
 **Find the `CHARS` array inside the game source code.**
 
-You can modify character definitions and their unlock settings.
+**You can modify character definitions and their unlock settings.**
 
 ### Power Up Customization
 
