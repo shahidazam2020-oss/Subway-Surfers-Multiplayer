@@ -959,7 +959,7 @@ If you want to improve the project:
 
 **The game uses original code and procedural low poly interpretations of city landmarks. Its music and sound effects are generated through code.**
 
-Three.js is distributed under its own MIT license. See `vendor/three/LICENSE`.
+**Three.js is distributed under its own MIT license. See `vendor/three/LICENSE`.**
 
 This is an independent project and is not affiliated with any commercial endless runner franchise.
 
