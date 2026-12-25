@@ -902,7 +902,7 @@ Verify that:
 
 ## 🗺️ Development Roadmap
 
-The following are possible future improvements, not claims about existing functionality.
+**The following are possible future improvements, not claims about existing functionality.**
 
 | Feature | Status |
 |:---|:---|
