@@ -809,7 +809,7 @@ src/main.js
 
 ### Power Up Customization
 
-Modify the `PU` table to adjust power up configuration.
+**Modify the `PU` table to adjust power up configuration.**
 
 ### Custom 3D Character
 
