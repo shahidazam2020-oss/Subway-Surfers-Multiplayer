@@ -890,7 +890,7 @@ Verify that:
 
 **Try changing the graphics preset to Low or Medium.**
 
-Also close unnecessary browser tabs and applications.
+**Also close unnecessary browser tabs and applications.**
 
 ### Multiplayer Disconnection
 
