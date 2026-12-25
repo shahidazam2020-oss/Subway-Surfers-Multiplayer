@@ -857,7 +857,7 @@ assets/player.glb
 
 ### Game Does Not Start
 
-Make sure you are using a local web server.
+**Make sure you are using a local web server.**
 
 Opening `index.html` directly may not work because the project uses JavaScript ES modules.
 
