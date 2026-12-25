@@ -947,7 +947,7 @@ If you want to improve the project:
 
 **This project is distributed under the MIT License.**
 
-See the `LICENSE` file for complete licensing information.
+**See the `LICENSE` file for complete licensing information.**
 
 ### Credits
 
