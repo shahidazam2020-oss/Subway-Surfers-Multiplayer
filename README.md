@@ -823,7 +823,7 @@ src/main.js
 assets/player.glb
 ```
 
-4. Update the `playerModel` setting in `CONFIG`.
+4. **Update the `playerModel` setting in `CONFIG`.**
 
 ---
 
