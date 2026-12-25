@@ -861,7 +861,7 @@ assets/player.glb
 
 **Opening `index.html` directly may not work because the project uses JavaScript ES modules.**
 
-You can run the frontend using:
+**You can run the frontend using:**
 
 ```bash
 python3 -m http.server 8000
