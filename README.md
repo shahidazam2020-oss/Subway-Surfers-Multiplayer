@@ -945,7 +945,7 @@ If you want to improve the project:
 
 ### License
 
-This project is distributed under the MIT License.
+**This project is distributed under the MIT License.**
 
 See the `LICENSE` file for complete licensing information.
 
