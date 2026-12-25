@@ -803,7 +803,7 @@ src/main.js
 
 ### Character Customization
 
-Find the `CHARS` array inside the game source code.
+**Find the `CHARS` array inside the game source code.**
 
 You can modify character definitions and their unlock settings.
 
