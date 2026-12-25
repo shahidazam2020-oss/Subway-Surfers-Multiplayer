@@ -927,7 +927,7 @@ Verify that:
 
 ## 🤝 Contributing
 
-Contributions and suggestions are welcome.
+**Contributions and suggestions are welcome.**
 
 If you want to improve the project:
 
