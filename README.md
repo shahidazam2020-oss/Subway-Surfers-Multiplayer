@@ -894,7 +894,7 @@ Verify that:
 
 ### Multiplayer Disconnection
 
-The server supports automatic reconnection for disconnected players using session tokens.
+**The server supports automatic reconnection for disconnected players using session tokens.**
 
 However, server restarts end active rooms because room data is stored in server memory.
 
