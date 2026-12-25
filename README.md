@@ -957,7 +957,7 @@ If you want to improve the project:
 * **Networking:** WebSocket and ws
 * **Audio:** Web Audio API
 
-The game uses original code and procedural low poly interpretations of city landmarks. Its music and sound effects are generated through code.
+**The game uses original code and procedural low poly interpretations of city landmarks. Its music and sound effects are generated through code.**
 
 Three.js is distributed under its own MIT license. See `vendor/three/LICENSE`.
 
