@@ -859,7 +859,7 @@ assets/player.glb
 
 **Make sure you are using a local web server.**
 
-Opening `index.html` directly may not work because the project uses JavaScript ES modules.
+**Opening `index.html` directly may not work because the project uses JavaScript ES modules.**
 
 You can run the frontend using:
 
