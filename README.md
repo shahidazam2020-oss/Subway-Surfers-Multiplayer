@@ -929,7 +929,7 @@ Verify that:
 
 **Contributions and suggestions are welcome.**
 
-If you want to improve the project:
+**If you want to improve the project:**
 
 1. Fork this repository.
 2. Create a new branch.
