@@ -999,7 +999,7 @@ This project reflects my interest in JavaScript, 3D graphics, game development, 
 
 ## ⭐ Support the Project
 
-If you enjoy playing or exploring this project, consider supporting its development.
+**If you enjoy playing or exploring this project, consider supporting its development.**
 
 * ⭐ Star the repository.
 * 🍴 Fork the project.
