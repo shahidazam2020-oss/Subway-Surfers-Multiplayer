@@ -979,7 +979,7 @@ Verify that:
 
 **I enjoy developing software projects, exploring new technologies, solving programming problems, and building interactive applications.**
 
-This project reflects my interest in JavaScript, 3D graphics, game development, networking, and real time multiplayer systems.
+**This project reflects my interest in JavaScript, 3D graphics, game development, networking, and real time multiplayer systems.**
 
 ### Connect With Me
 
