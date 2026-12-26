@@ -977,7 +977,7 @@ Verify that:
 
 **I'm Shahid Azam, a Computer Science graduate and MS Computer Science student at the Institute of Management Sciences, Peshawar.**
 
-I enjoy developing software projects, exploring new technologies, solving programming problems, and building interactive applications.
+**I enjoy developing software projects, exploring new technologies, solving programming problems, and building interactive applications.**
 
 This project reflects my interest in JavaScript, 3D graphics, game development, networking, and real time multiplayer systems.
 
