@@ -975,7 +975,7 @@ Verify that:
   Chitral, Pakistan
 </p>
 
-I'm Shahid Azam, a Computer Science graduate and MS Computer Science student at the Institute of Management Sciences, Peshawar.
+**I'm Shahid Azam, a Computer Science graduate and MS Computer Science student at the Institute of Management Sciences, Peshawar.**
 
 I enjoy developing software projects, exploring new technologies, solving programming problems, and building interactive applications.
 
