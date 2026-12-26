@@ -1008,7 +1008,7 @@ This project reflects my interest in JavaScript, 3D graphics, game development, 
 * 🤝 Contribute improvements.
 * 📢 Share the project with other developers.
 
-Your feedback and contributions are appreciated!
+**Your feedback and contributions are appreciated!**
 
 <p align="center">
   <strong>🚇 Run the Rails. Explore the World. Race Together!</strong>
